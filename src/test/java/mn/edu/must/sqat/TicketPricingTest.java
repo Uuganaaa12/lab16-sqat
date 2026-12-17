@@ -94,7 +94,7 @@ class TicketPricingTest {
         assertThrows(IllegalArgumentException.class, () -> tp.basePrice(121));
     }
 
-    // T12, T13, T15-T19
+    // T12, T13, T15-T20
     @ParameterizedTest(name = "{0} нас, weekend={1}, {2} хүн: {3}")
     @DisplayName("finalPrice: амралтын өдөр ба бүлгийн зааг")
     @CsvSource({
@@ -104,7 +104,8 @@ class TicketPricingTest {
         "30, true, 9, 12000",
         "30, true, 10, 10200",
         "12, true, 1, 6000",
-        "70, true, 10, 4080"
+        "70, true, 10, 4080",
+        "3, true, 10, 0"
     })
     void finalPriceByRules(int age, boolean weekend, int groupSize, int expected) {
         assertEquals(expected, tp.finalPrice(age, weekend, groupSize),

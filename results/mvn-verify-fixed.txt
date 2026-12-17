@@ -37,11 +37,11 @@ Audit done.
 [INFO]  T E S T S
 [INFO] -------------------------------------------------------
 [INFO] Running mn.edu.must.sqat.TicketPricingTest
-[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.137 s -- in mn.edu.must.sqat.TicketPricingTest
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.094 s -- in mn.edu.must.sqat.TicketPricingTest
 [INFO] 
 [INFO] Results:
 [INFO] 
-[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0
 [INFO] 
 [INFO] 
 [INFO] --- jar:3.5.0:jar (default-jar) @ lab16-final ---
@@ -58,6 +58,6 @@ Audit done.
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  2.198 s
-[INFO] Finished at: 2026-12-17T22:07:50+08:00
+[INFO] Total time:  2.285 s
+[INFO] Finished at: 2026-12-17T22:10:47+08:00
 [INFO] ------------------------------------------------------------------------
